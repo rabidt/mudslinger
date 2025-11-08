@@ -1,1 +1,14 @@
-/venv/
+configClient.js
+configServer.js
+node_modules/
+ts/build/
+static/public/codemirror/
+static/public/jqwidgets/
+static/public/jquery.min.js
+static/public/socket.io.min.js
+static/public/mudslinger.js
+static/public/configClient.js
+static/test/qunit/
+static/test/mudslingerTest.js
+dist/
+mudslinger.sublime-workspace

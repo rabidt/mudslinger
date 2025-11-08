@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+        "outDir": "../dist",
+        "noImplicitAny": true,
+        "noImplicitReturns": true,
+        "skipLibCheck": true
+    },
+    "include": [
+        "./src/server/*"
+    ]
+}

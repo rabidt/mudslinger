@@ -1,0 +1,18 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.DS_Store
+.dist
+coverage
+.tmp
+.cache
+ts/build
+static/test/qunit
+
+# Editor/project files
+*.sublime-project
+*.sublime-workspace
+.vscode
+.idea
+
