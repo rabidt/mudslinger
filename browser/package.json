@@ -23,7 +23,7 @@
     "qunit": "^2.6.0",
     "socket.io-client": "^1.7.2",
     "typescript": "^3.9.5",
-    "webpack": "^4.43.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^3.3.11"
   }
 }
