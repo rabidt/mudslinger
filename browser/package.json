@@ -20,10 +20,10 @@
     "jquery": "^2.2.4",
     "jqwidgets-framework": "^9.1.6",
     "moxios": "^0.4.0",
-    "qunit": "^2.6.0",
+    "qunit": "^2.25.0",
     "socket.io-client": "^1.7.2",
     "typescript": "^3.9.5",
-    "webpack": "^4.43.0",
+    "webpack": "^5.105.2",
     "webpack-cli": "^3.3.11"
   }
 }
